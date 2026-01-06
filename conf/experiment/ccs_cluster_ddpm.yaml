@@ -1,0 +1,8 @@
+# @package _global_
+
+defaults:
+  - override /data: ccs_cluster
+  - override /model: cluster_ddpm
+  - override /optim: default
+  - override /logging: default
+  - _self_

@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Hydra / outputs
+outputs/
+multirun/
+*.hydra/
+
+# Lightning
+lightning_logs/
+checkpoints/
+*.ckpt
+
+# Weights & Biases
+wandb/
+wandb-debug.log
+wandb-debug-internal.log
+
+# Data / large artifacts (adjust to your layout)
+data/
+datasets/
+*.pt
+*.pth
+*.pkl
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.lmdb
+
+# Chemistry files
+*.sdf
+*.mol
+*.mol2
+*.pdb
+
+# Cached downloads
+.cache/

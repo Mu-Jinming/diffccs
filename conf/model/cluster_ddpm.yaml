@@ -1,0 +1,18 @@
+defaults:
+  - diffusion
+  - _self_
+
+_target_: diffcca.pl_modules.cluster_ddpm.ClusterDDPM
+
+optim: ${optim}
+data: ${data}
+logging: ${logging}
+
+denoiser:
+  _target_: diffcca.pl_modules.cluster_denoiser.ClusterDenoiser
+  hidden_dim: 512
+  num_layers: 10
+  time_dim: 256
+  ccs_dim: 64
+  rbf_dim: 64
+  r_max: 10.0
